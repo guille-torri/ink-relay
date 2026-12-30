@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ink Relay — Two ink maps of PHerc. Paris. 4</title>
+<meta name="description" content="Compare two public ink predictions in the same 3D coordinates. Explore five examples and test the coverage gain across four turns of PHerc. Paris. 4.">
+<meta name="theme-color" content="#f8f7f1">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="viewer.js" defer></script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="">Ink Relay</a>
+  <span class="micro">PHerc. Paris. 4 <b>/</b> December 2026</span>
+  <a class="link" href="https://github.com/guille-torri/ink-relay#readme">Source code <span aria-hidden="true">↗</span></a>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <div>
+      <div class="micro accent">Vesuvius Challenge &nbsp; / &nbsp; Progress Prizes</div>
+      <h1>One scroll, <em>two ink maps.</em></h1>
+      <p>A gap in one flattened view of a scroll can have a prediction in another. Ink Relay uses the 3D scan to match the same patch of papyrus and bring both predictions into one view.</p>
+    </div>
+    <div class="gain">
+      <strong>+39.4%</strong>
+      <span>more cells with an ink score</span>
+      <a href="#results">Across four turns &nbsp;↓</a>
+    </div>
+  </section>
+  <section class="viewer" aria-label="Interactive comparison">
+    <div class="toolbar">
+      <div class="browse">
+        <button id="prev" aria-label="Previous example">←</button>
+        <select id="area" aria-label="Select example">
+          <option value="line">01 / Turn 140 · A</option>
+          <option value="lower">02 / Turn 140 · B</option>
+          <option value="upper">03 / Turn 140 · C</option>
+          <option value="outside">04 / Turn 141</option>
+          <option value="wide">05 / Turn 138</option>
+        </select>
+        <button id="next" aria-label="Next example">→</button>
+      </div>
+      <div class="legend">
+        <label><input type="checkbox" id="added" checked>Show additions</label>
+        <label><input type="checkbox" id="conflict">Show conflicts</label>
+      </div>
+    </div>
+    <div id="stage" aria-busy="true">
+      <figure>
+        <figcaption><b>Before</b><span id="one">June map</span></figcaption>
+        <div class="frame"><canvas id="first" width="970" height="162" aria-label="Primary map projected onto the target surface"></canvas></div>
+      </figure>
+      <figure>
+        <figcaption><b>After</b><span id="two">June + July</span></figcaption>
+        <div class="frame"><canvas id="both" width="970" height="162" aria-label="Primary map with available predictions added in its gaps"></canvas></div>
+      </figure>
+    </div>
+    <p id="fail" role="alert" hidden>Images unavailable. Please reload or open the source files below.</p>
+    <noscript>Enable JavaScript to compare the two maps. The full measurement is below.</noscript>
+    <div class="caption">
+      <div id="note" aria-live="polite"></div>
+      <div class="key"><i></i> Unmapped &nbsp; <i></i> Higher score</div>
+    </div>
+  </section>
+  <section class="results" id="results">
+    <div>
+      <div class="micro accent">Coverage test</div>
+      <h2>What did we gain?</h2>
+      <p>For each turn, we started with the map that covered more of it. The other map added <strong>64,359</strong> scores without changing any existing value, even a zero.</p>
+      <p>Coverage rose from <strong>22.3% to 31.0%</strong> of 733,567 eligible cells. The gain measures where a reviewer can inspect a prediction. Whether those marks are ink remains an open question.</p>
+    </div>
+    <div class="chart">
+      <table>
+        <caption>Cells with a projected score, by turn</caption>
+        <thead><tr><th>Turn</th><th>One map</th><th>Added</th><th>Combined</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">138</th><td>20,744</td><td>+63</td><td>20,807</td></tr>
+          <tr><th scope="row">140</th><td>68,382</td><td>+30,211</td><td>98,593</td></tr>
+          <tr><th scope="row">141</th><td>38,454</td><td>+23,181</td><td>61,635</td></tr>
+          <tr><th scope="row">142</th><td>35,656</td><td>+10,904</td><td>46,560</td></tr>
+        </tbody>
+        <tfoot><tr><th scope="row">Total</th><td>163,236</td><td>+64,359</td><td>227,595</td></tr></tfoot>
+      </table>
+    </div>
+  </section>
+  <section class="details" aria-label="Checks and limitations">
+    <details>
+      <summary>Do the added predictions line up?</summary>
+      <div class="inside">
+        <p>We checked added scores of at least 128/255 against a separate VOLUTA rendering of the same scan. At the matching location, <strong>52.1%</strong> also had a high score. Shifting the reference left or right by 8 or 16 cells dropped that to <strong>23.3–26.0%</strong>.</p>
+        <p>The comparison used the same 5,162 cells valid at all five offsets on turns 140–142. Turn 138 had none. This checks spatial alignment only. The renderings share scan data, and a nearby sheet can still pass the geometry checks.</p>
+      </div>
+    </details>
+    <details>
+      <summary>How does Ink Relay decide what to keep?</summary>
+      <div class="inside">
+        <p>Two public predictions for segment w126–127, from June 23 and July 1, use different surface meshes. For each eligible VOLUTA cell center, we look for a point within 30 µm on each mesh, with surface normals aligned to within 30° up to sign.</p>
+        <p>The primary map always wins an overlap. Of 39,224 overlaps, 3,184 fell on opposite sides of 128/255. Turn on <strong>Show conflicts</strong> to see them in rust. Each output keeps a source mask and the original match coordinates.</p>
+        <p>The five examples are enlarged, rotated crops. Totals use one sample per eligible cell on four turn grids selected for this case study. Other parts of the scroll may behave differently.</p>
+      </div>
+    </details>
+  </section>
+  <div class="repro">
+    <a class="cta" href="https://github.com/guille-torri/ink-relay#reproduce-the-test">Reproduce the test <span aria-hidden="true">↗</span></a>
+    <a class="link" href="results.json">Full results (JSON) <span aria-hidden="true">↗</span></a>
+  </div>
+</main>
+<footer class="wrap">
+  <div>Guillermo Torrigino <span>Built and tested with OpenAI Codex</span></div>
+  <p>Technical demonstration using <a href="https://scrollprize.org/data_browser/PHercParis4">Vesuvius Challenge data</a> from EduceLab, Institut de France and ESRF, and <a href="https://github.com/AndreasHad04/voluta-paris4">VOLUTA Paris 4</a> by AndreasHad04. Reprojected and color-coded for comparison. <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> and the scroll’s <a href="https://scrollprize.org/data_browser/PHercParis4">publication restrictions</a> apply.</p>
+</footer>
+</body>
+</html>

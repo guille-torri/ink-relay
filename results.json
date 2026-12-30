@@ -1,0 +1,1129 @@
+{
+  "reports": [
+    {
+      "individual": [
+        {
+          "width": 853,
+          "height": 846,
+          "turn": 138,
+          "primary": "june",
+          "limit": 30,
+          "threshold": 128,
+          "valid": 181927,
+          "june": 20744,
+          "july": 566,
+          "baseline": 20744,
+          "extra": 63,
+          "baselineHigh": 3850,
+          "baselineAgreed": 2187,
+          "extraRefHigh": 26,
+          "extraHigh": 22,
+          "extraAgreed": 16,
+          "overlap": 503,
+          "disagree": 37,
+          "disagreeAgreed": 20,
+          "bothHigh": 98,
+          "bothAgreed": 75,
+          "covered": 20807,
+          "mergedHigh": 3872,
+          "mergedAgreed": 2203,
+          "gain": 0.0030370227535672966,
+          "extraAgreement": 0.7272727272727273,
+          "extraPrevalence": 0.4126984126984127,
+          "control": {
+            "n": 0,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "rates": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "width": 853,
+          "height": 838,
+          "turn": 140,
+          "primary": "june",
+          "limit": 30,
+          "threshold": 128,
+          "valid": 207306,
+          "june": 68382,
+          "july": 55990,
+          "baseline": 68382,
+          "extra": 30211,
+          "baselineHigh": 10677,
+          "baselineAgreed": 5916,
+          "extraRefHigh": 6624,
+          "extraHigh": 4748,
+          "extraAgreed": 2631,
+          "overlap": 25779,
+          "disagree": 2030,
+          "disagreeAgreed": 590,
+          "bothHigh": 3617,
+          "bothAgreed": 2339,
+          "covered": 98593,
+          "mergedHigh": 15425,
+          "mergedAgreed": 8547,
+          "gain": 0.4417975490626188,
+          "extraAgreement": 0.5541280539174389,
+          "extraPrevalence": 0.21925788620039058,
+          "control": {
+            "n": 3117,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              857,
+              813,
+              1741,
+              798,
+              838
+            ],
+            "rates": [
+              0.2749438562720565,
+              0.26082771896053897,
+              0.5585498877125441,
+              0.25601539942252166,
+              0.2688482515239012
+            ]
+          }
+        },
+        {
+          "width": 851,
+          "height": 785,
+          "turn": 141,
+          "primary": "july",
+          "limit": 30,
+          "threshold": 128,
+          "valid": 188120,
+          "june": 30688,
+          "july": 38454,
+          "baseline": 38454,
+          "extra": 23181,
+          "baselineHigh": 5087,
+          "baselineAgreed": 2485,
+          "extraRefHigh": 3985,
+          "extraHigh": 2426,
+          "extraAgreed": 1135,
+          "overlap": 7507,
+          "disagree": 545,
+          "disagreeAgreed": 135,
+          "bothHigh": 499,
+          "bothAgreed": 266,
+          "covered": 61635,
+          "mergedHigh": 7513,
+          "mergedAgreed": 3620,
+          "gain": 0.6028241535340927,
+          "extraAgreement": 0.46784830997526794,
+          "extraPrevalence": 0.1719080281264829,
+          "control": {
+            "n": 1305,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              323,
+              271,
+              623,
+              291,
+              300
+            ],
+            "rates": [
+              0.2475095785440613,
+              0.20766283524904214,
+              0.47739463601532567,
+              0.22298850574712645,
+              0.22988505747126436
+            ]
+          }
+        },
+        {
+          "width": 846,
+          "height": 774,
+          "turn": 142,
+          "primary": "july",
+          "limit": 30,
+          "threshold": 128,
+          "valid": 156214,
+          "june": 16339,
+          "july": 35656,
+          "baseline": 35656,
+          "extra": 10904,
+          "baselineHigh": 3931,
+          "baselineAgreed": 1627,
+          "extraRefHigh": 1788,
+          "extraHigh": 1114,
+          "extraAgreed": 490,
+          "overlap": 5435,
+          "disagree": 572,
+          "disagreeAgreed": 157,
+          "bothHigh": 373,
+          "bothAgreed": 211,
+          "covered": 46560,
+          "mergedHigh": 5045,
+          "mergedAgreed": 2117,
+          "gain": 0.3058110836885798,
+          "extraAgreement": 0.4398563734290844,
+          "extraPrevalence": 0.16397652237710933,
+          "control": {
+            "n": 740,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              160,
+              120,
+              326,
+              159,
+              120
+            ],
+            "rates": [
+              0.21621621621621623,
+              0.16216216216216217,
+              0.44054054054054054,
+              0.21486486486486486,
+              0.16216216216216217
+            ]
+          }
+        }
+      ],
+      "pooled": {
+        "turn": "all",
+        "primary": "per-turn",
+        "limit": 30,
+        "threshold": 128,
+        "valid": 733567,
+        "june": 136153,
+        "july": 130666,
+        "baseline": 163236,
+        "extra": 64359,
+        "baselineHigh": 23545,
+        "baselineAgreed": 12215,
+        "extraRefHigh": 12423,
+        "extraHigh": 8310,
+        "extraAgreed": 4272,
+        "overlap": 39224,
+        "disagree": 3184,
+        "disagreeAgreed": 902,
+        "bothHigh": 4587,
+        "bothAgreed": 2891,
+        "covered": 227595,
+        "mergedHigh": 31855,
+        "mergedAgreed": 16487,
+        "gain": 0.39426964640152906,
+        "extraAgreement": 0.5140794223826715,
+        "extraPrevalence": 0.19302661632405724,
+        "control": {
+          "n": 5162,
+          "offsets": [
+            -16,
+            -8,
+            0,
+            8,
+            16
+          ],
+          "matches": [
+            1340,
+            1204,
+            2690,
+            1248,
+            1258
+          ],
+          "rates": [
+            0.2595893064703603,
+            0.23324292909724914,
+            0.5211158465710964,
+            0.24176675707090275,
+            0.24370399070127857
+          ]
+        }
+      }
+    },
+    {
+      "individual": [
+        {
+          "width": 853,
+          "height": 846,
+          "turn": 138,
+          "primary": "june",
+          "limit": 15,
+          "threshold": 128,
+          "valid": 181927,
+          "june": 10749,
+          "july": 253,
+          "baseline": 10749,
+          "extra": 95,
+          "baselineHigh": 2000,
+          "baselineAgreed": 1165,
+          "extraRefHigh": 37,
+          "extraHigh": 27,
+          "extraAgreed": 21,
+          "overlap": 158,
+          "disagree": 7,
+          "disagreeAgreed": 3,
+          "bothHigh": 17,
+          "bothAgreed": 17,
+          "covered": 10844,
+          "mergedHigh": 2027,
+          "mergedAgreed": 1186,
+          "gain": 0.008838031444785562,
+          "extraAgreement": 0.7777777777777778,
+          "extraPrevalence": 0.3894736842105263,
+          "control": {
+            "n": 0,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "rates": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "width": 853,
+          "height": 838,
+          "turn": 140,
+          "primary": "june",
+          "limit": 15,
+          "threshold": 128,
+          "valid": 207306,
+          "june": 39101,
+          "july": 30925,
+          "baseline": 39101,
+          "extra": 22246,
+          "baselineHigh": 5997,
+          "baselineAgreed": 3352,
+          "extraRefHigh": 4780,
+          "extraHigh": 3328,
+          "extraAgreed": 1891,
+          "overlap": 8679,
+          "disagree": 620,
+          "disagreeAgreed": 192,
+          "bothHigh": 1386,
+          "bothAgreed": 883,
+          "covered": 61347,
+          "mergedHigh": 9325,
+          "mergedAgreed": 5243,
+          "gain": 0.5689368558348892,
+          "extraAgreement": 0.5682091346153846,
+          "extraPrevalence": 0.2148700890047649,
+          "control": {
+            "n": 2268,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              621,
+              565,
+              1289,
+              547,
+              632
+            ],
+            "rates": [
+              0.27380952380952384,
+              0.24911816578483245,
+              0.568342151675485,
+              0.24118165784832452,
+              0.2786596119929453
+            ]
+          }
+        },
+        {
+          "width": 851,
+          "height": 785,
+          "turn": 141,
+          "primary": "july",
+          "limit": 15,
+          "threshold": 128,
+          "valid": 188120,
+          "june": 15242,
+          "july": 20993,
+          "baseline": 20993,
+          "extra": 12819,
+          "baselineHigh": 2648,
+          "baselineAgreed": 1342,
+          "extraRefHigh": 2136,
+          "extraHigh": 1111,
+          "extraAgreed": 528,
+          "overlap": 2423,
+          "disagree": 138,
+          "disagreeAgreed": 34,
+          "bothHigh": 167,
+          "bothAgreed": 81,
+          "covered": 33812,
+          "mergedHigh": 3759,
+          "mergedAgreed": 1870,
+          "gain": 0.6106321154670604,
+          "extraAgreement": 0.4752475247524752,
+          "extraPrevalence": 0.16662766206412358,
+          "control": {
+            "n": 589,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              146,
+              117,
+              273,
+              120,
+              125
+            ],
+            "rates": [
+              0.24787775891341257,
+              0.19864176570458403,
+              0.4634974533106961,
+              0.2037351443123939,
+              0.21222410865874364
+            ]
+          }
+        },
+        {
+          "width": 846,
+          "height": 774,
+          "turn": 142,
+          "primary": "july",
+          "limit": 15,
+          "threshold": 128,
+          "valid": 156214,
+          "june": 9055,
+          "july": 19654,
+          "baseline": 19654,
+          "extra": 7444,
+          "baselineHigh": 2161,
+          "baselineAgreed": 944,
+          "extraRefHigh": 1269,
+          "extraHigh": 783,
+          "extraAgreed": 367,
+          "overlap": 1611,
+          "disagree": 135,
+          "disagreeAgreed": 42,
+          "bothHigh": 145,
+          "bothAgreed": 90,
+          "covered": 27098,
+          "mergedHigh": 2944,
+          "mergedAgreed": 1311,
+          "gain": 0.37875241681082733,
+          "extraAgreement": 0.46871008939974457,
+          "extraPrevalence": 0.17047286405158518,
+          "control": {
+            "n": 531,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              116,
+              96,
+              249,
+              136,
+              95
+            ],
+            "rates": [
+              0.2184557438794727,
+              0.1807909604519774,
+              0.4689265536723164,
+              0.256120527306968,
+              0.17890772128060264
+            ]
+          }
+        }
+      ],
+      "pooled": {
+        "turn": "all",
+        "primary": "per-turn",
+        "limit": 15,
+        "threshold": 128,
+        "valid": 733567,
+        "june": 74147,
+        "july": 71825,
+        "baseline": 90497,
+        "extra": 42604,
+        "baselineHigh": 12806,
+        "baselineAgreed": 6803,
+        "extraRefHigh": 8222,
+        "extraHigh": 5249,
+        "extraAgreed": 2807,
+        "overlap": 12871,
+        "disagree": 900,
+        "disagreeAgreed": 271,
+        "bothHigh": 1715,
+        "bothAgreed": 1071,
+        "covered": 133101,
+        "mergedHigh": 18055,
+        "mergedAgreed": 9610,
+        "gain": 0.4707780368410003,
+        "extraAgreement": 0.5347685273385406,
+        "extraPrevalence": 0.19298657403060746,
+        "control": {
+          "n": 3388,
+          "offsets": [
+            -16,
+            -8,
+            0,
+            8,
+            16
+          ],
+          "matches": [
+            883,
+            778,
+            1811,
+            803,
+            852
+          ],
+          "rates": [
+            0.26062573789846516,
+            0.2296340023612751,
+            0.5345336481700118,
+            0.237012987012987,
+            0.2514757969303424
+          ]
+        }
+      }
+    },
+    {
+      "individual": [
+        {
+          "width": 853,
+          "height": 846,
+          "turn": 138,
+          "primary": "june",
+          "limit": 30,
+          "threshold": 96,
+          "valid": 181927,
+          "june": 20744,
+          "july": 566,
+          "baseline": 20744,
+          "extra": 63,
+          "baselineHigh": 4444,
+          "baselineAgreed": 2500,
+          "extraRefHigh": 29,
+          "extraHigh": 25,
+          "extraAgreed": 18,
+          "overlap": 503,
+          "disagree": 55,
+          "disagreeAgreed": 21,
+          "bothHigh": 104,
+          "bothAgreed": 82,
+          "covered": 20807,
+          "mergedHigh": 4469,
+          "mergedAgreed": 2518,
+          "gain": 0.0030370227535672966,
+          "extraAgreement": 0.72,
+          "extraPrevalence": 0.4603174603174603,
+          "control": {
+            "n": 0,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "rates": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "width": 853,
+          "height": 838,
+          "turn": 140,
+          "primary": "june",
+          "limit": 30,
+          "threshold": 96,
+          "valid": 207306,
+          "june": 68382,
+          "july": 55990,
+          "baseline": 68382,
+          "extra": 30211,
+          "baselineHigh": 12708,
+          "baselineAgreed": 7018,
+          "extraRefHigh": 7992,
+          "extraHigh": 5653,
+          "extraAgreed": 3168,
+          "overlap": 25779,
+          "disagree": 2359,
+          "disagreeAgreed": 722,
+          "bothHigh": 4218,
+          "bothAgreed": 2695,
+          "covered": 98593,
+          "mergedHigh": 18361,
+          "mergedAgreed": 10186,
+          "gain": 0.4417975490626188,
+          "extraAgreement": 0.5604104015566955,
+          "extraPrevalence": 0.2645394061765582,
+          "control": {
+            "n": 3685,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              1138,
+              1111,
+              2074,
+              1114,
+              1132
+            ],
+            "rates": [
+              0.30881953867028494,
+              0.30149253731343284,
+              0.5628222523744911,
+              0.3023066485753053,
+              0.30719131614654005
+            ]
+          }
+        },
+        {
+          "width": 851,
+          "height": 785,
+          "turn": 141,
+          "primary": "july",
+          "limit": 30,
+          "threshold": 96,
+          "valid": 188120,
+          "june": 30688,
+          "july": 38454,
+          "baseline": 38454,
+          "extra": 23181,
+          "baselineHigh": 6275,
+          "baselineAgreed": 3044,
+          "extraRefHigh": 5034,
+          "extraHigh": 3097,
+          "extraAgreed": 1440,
+          "overlap": 7507,
+          "disagree": 686,
+          "disagreeAgreed": 187,
+          "bothHigh": 629,
+          "bothAgreed": 330,
+          "covered": 61635,
+          "mergedHigh": 9372,
+          "mergedAgreed": 4484,
+          "gain": 0.6028241535340927,
+          "extraAgreement": 0.46496609622215046,
+          "extraPrevalence": 0.21716060566843537,
+          "control": {
+            "n": 1652,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              450,
+              413,
+              775,
+              436,
+              427
+            ],
+            "rates": [
+              0.27239709443099275,
+              0.25,
+              0.46912832929782083,
+              0.2639225181598063,
+              0.2584745762711864
+            ]
+          }
+        },
+        {
+          "width": 846,
+          "height": 774,
+          "turn": 142,
+          "primary": "july",
+          "limit": 30,
+          "threshold": 96,
+          "valid": 156214,
+          "june": 16339,
+          "july": 35656,
+          "baseline": 35656,
+          "extra": 10904,
+          "baselineHigh": 4913,
+          "baselineAgreed": 2120,
+          "extraRefHigh": 2309,
+          "extraHigh": 1414,
+          "extraAgreed": 627,
+          "overlap": 5435,
+          "disagree": 705,
+          "disagreeAgreed": 221,
+          "bothHigh": 489,
+          "bothAgreed": 269,
+          "covered": 46560,
+          "mergedHigh": 6327,
+          "mergedAgreed": 2747,
+          "gain": 0.3058110836885798,
+          "extraAgreement": 0.4434229137199434,
+          "extraPrevalence": 0.2117571533382245,
+          "control": {
+            "n": 900,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              201,
+              180,
+              404,
+              249,
+              203
+            ],
+            "rates": [
+              0.22333333333333333,
+              0.2,
+              0.4488888888888889,
+              0.27666666666666667,
+              0.22555555555555556
+            ]
+          }
+        }
+      ],
+      "pooled": {
+        "turn": "all",
+        "primary": "per-turn",
+        "limit": 30,
+        "threshold": 96,
+        "valid": 733567,
+        "june": 136153,
+        "july": 130666,
+        "baseline": 163236,
+        "extra": 64359,
+        "baselineHigh": 28340,
+        "baselineAgreed": 14682,
+        "extraRefHigh": 15364,
+        "extraHigh": 10189,
+        "extraAgreed": 5253,
+        "overlap": 39224,
+        "disagree": 3805,
+        "disagreeAgreed": 1151,
+        "bothHigh": 5440,
+        "bothAgreed": 3376,
+        "covered": 227595,
+        "mergedHigh": 38529,
+        "mergedAgreed": 19935,
+        "gain": 0.39426964640152906,
+        "extraAgreement": 0.5155559917558151,
+        "extraPrevalence": 0.23872341086716697,
+        "control": {
+          "n": 6237,
+          "offsets": [
+            -16,
+            -8,
+            0,
+            8,
+            16
+          ],
+          "matches": [
+            1789,
+            1704,
+            3253,
+            1799,
+            1762
+          ],
+          "rates": [
+            0.2868366201699535,
+            0.27320827320827323,
+            0.5215648548981883,
+            0.2884399551066218,
+            0.2825076158409492
+          ]
+        }
+      }
+    },
+    {
+      "individual": [
+        {
+          "width": 853,
+          "height": 846,
+          "turn": 138,
+          "primary": "june",
+          "limit": 30,
+          "threshold": 160,
+          "valid": 181927,
+          "june": 20744,
+          "july": 566,
+          "baseline": 20744,
+          "extra": 63,
+          "baselineHigh": 3317,
+          "baselineAgreed": 1914,
+          "extraRefHigh": 24,
+          "extraHigh": 19,
+          "extraAgreed": 15,
+          "overlap": 503,
+          "disagree": 32,
+          "disagreeAgreed": 18,
+          "bothHigh": 81,
+          "bothAgreed": 64,
+          "covered": 20807,
+          "mergedHigh": 3336,
+          "mergedAgreed": 1929,
+          "gain": 0.0030370227535672966,
+          "extraAgreement": 0.7894736842105263,
+          "extraPrevalence": 0.38095238095238093,
+          "control": {
+            "n": 0,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "rates": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "width": 853,
+          "height": 838,
+          "turn": 140,
+          "primary": "june",
+          "limit": 30,
+          "threshold": 160,
+          "valid": 207306,
+          "june": 68382,
+          "july": 55990,
+          "baseline": 68382,
+          "extra": 30211,
+          "baselineHigh": 9031,
+          "baselineAgreed": 5077,
+          "extraRefHigh": 5551,
+          "extraHigh": 3958,
+          "extraAgreed": 2226,
+          "overlap": 25779,
+          "disagree": 1723,
+          "disagreeAgreed": 514,
+          "bothHigh": 3134,
+          "bothAgreed": 2030,
+          "covered": 98593,
+          "mergedHigh": 12989,
+          "mergedAgreed": 7303,
+          "gain": 0.4417975490626188,
+          "extraAgreement": 0.5624052551793836,
+          "extraPrevalence": 0.18374102148224156,
+          "control": {
+            "n": 2630,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              620,
+              579,
+              1489,
+              591,
+              629
+            ],
+            "rates": [
+              0.23574144486692014,
+              0.22015209125475285,
+              0.5661596958174905,
+              0.2247148288973384,
+              0.2391634980988593
+            ]
+          }
+        },
+        {
+          "width": 851,
+          "height": 785,
+          "turn": 141,
+          "primary": "july",
+          "limit": 30,
+          "threshold": 160,
+          "valid": 188120,
+          "june": 30688,
+          "july": 38454,
+          "baseline": 38454,
+          "extra": 23181,
+          "baselineHigh": 4123,
+          "baselineAgreed": 2089,
+          "extraRefHigh": 3187,
+          "extraHigh": 1952,
+          "extraAgreed": 950,
+          "overlap": 7507,
+          "disagree": 418,
+          "disagreeAgreed": 89,
+          "bothHigh": 400,
+          "bothAgreed": 226,
+          "covered": 61635,
+          "mergedHigh": 6075,
+          "mergedAgreed": 3039,
+          "gain": 0.6028241535340927,
+          "extraAgreement": 0.48668032786885246,
+          "extraPrevalence": 0.13748328372373927,
+          "control": {
+            "n": 1067,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              233,
+              192,
+              527,
+              205,
+              219
+            ],
+            "rates": [
+              0.21836925960637302,
+              0.17994376757263356,
+              0.4939081537019681,
+              0.19212746016869728,
+              0.20524835988753515
+            ]
+          }
+        },
+        {
+          "width": 846,
+          "height": 774,
+          "turn": 142,
+          "primary": "july",
+          "limit": 30,
+          "threshold": 160,
+          "valid": 156214,
+          "june": 16339,
+          "july": 35656,
+          "baseline": 35656,
+          "extra": 10904,
+          "baselineHigh": 3130,
+          "baselineAgreed": 1292,
+          "extraRefHigh": 1371,
+          "extraHigh": 913,
+          "extraAgreed": 409,
+          "overlap": 5435,
+          "disagree": 471,
+          "disagreeAgreed": 104,
+          "bothHigh": 288,
+          "bothAgreed": 167,
+          "covered": 46560,
+          "mergedHigh": 4043,
+          "mergedAgreed": 1701,
+          "gain": 0.3058110836885798,
+          "extraAgreement": 0.447973713033954,
+          "extraPrevalence": 0.1257336757153338,
+          "control": {
+            "n": 613,
+            "offsets": [
+              -16,
+              -8,
+              0,
+              8,
+              16
+            ],
+            "matches": [
+              108,
+              73,
+              270,
+              104,
+              79
+            ],
+            "rates": [
+              0.1761827079934747,
+              0.11908646003262642,
+              0.44045676998368677,
+              0.16965742251223492,
+              0.12887438825448613
+            ]
+          }
+        }
+      ],
+      "pooled": {
+        "turn": "all",
+        "primary": "per-turn",
+        "limit": 30,
+        "threshold": 160,
+        "valid": 733567,
+        "june": 136153,
+        "july": 130666,
+        "baseline": 163236,
+        "extra": 64359,
+        "baselineHigh": 19601,
+        "baselineAgreed": 10372,
+        "extraRefHigh": 10133,
+        "extraHigh": 6842,
+        "extraAgreed": 3600,
+        "overlap": 39224,
+        "disagree": 2644,
+        "disagreeAgreed": 725,
+        "bothHigh": 3903,
+        "bothAgreed": 2487,
+        "covered": 227595,
+        "mergedHigh": 26443,
+        "mergedAgreed": 13972,
+        "gain": 0.39426964640152906,
+        "extraAgreement": 0.5261619409529378,
+        "extraPrevalence": 0.15744495719324414,
+        "control": {
+          "n": 4310,
+          "offsets": [
+            -16,
+            -8,
+            0,
+            8,
+            16
+          ],
+          "matches": [
+            961,
+            844,
+            2286,
+            900,
+            927
+          ],
+          "rates": [
+            0.22296983758700695,
+            0.19582366589327146,
+            0.5303944315545244,
+            0.2088167053364269,
+            0.2150812064965197
+          ]
+        }
+      }
+    }
+  ],
+  "examples": [
+    {
+      "name": "wide",
+      "width": 1030,
+      "height": 222,
+      "primary": "june",
+      "valid": 181517,
+      "before": 87164,
+      "extra": 47,
+      "conflicts": 27,
+      "turn": 138
+    },
+    {
+      "name": "upper",
+      "width": 860,
+      "height": 173,
+      "primary": "june",
+      "valid": 130311,
+      "before": 101331,
+      "extra": 11642,
+      "conflicts": 4781,
+      "turn": 140
+    },
+    {
+      "name": "lower",
+      "width": 730,
+      "height": 164,
+      "primary": "june",
+      "valid": 95031,
+      "before": 63851,
+      "extra": 21941,
+      "conflicts": 3900,
+      "turn": 140
+    },
+    {
+      "name": "line",
+      "width": 970,
+      "height": 162,
+      "primary": "june",
+      "valid": 135335,
+      "before": 52363,
+      "extra": 28787,
+      "conflicts": 307,
+      "turn": 140
+    },
+    {
+      "name": "outside",
+      "width": 670,
+      "height": 300,
+      "primary": "july",
+      "valid": 160865,
+      "before": 34908,
+      "extra": 22717,
+      "conflicts": 203,
+      "turn": 141
+    }
+  ]
+}

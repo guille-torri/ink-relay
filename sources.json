@@ -1,0 +1,156 @@
+{
+  "subject": "PHerc. Paris. 4, volume 20260411134726, 2.4 micrometres per voxel",
+  "scan_credit": "Vesuvius Challenge, EduceLab, Institut de France and ESRF",
+  "data_browser": "https://scrollprize.org/data_browser/PHercParis4",
+  "june": "20260623171400-w126-127, tifxyz mesh and ds8 ink prediction",
+  "july": "20260701183150-w126-127, tifxyz mesh and ds8 ink prediction",
+  "turns": "VOLUTA Paris 4 by AndreasHad04, fine geometry from the viewer and grayscale predictions from individual turns",
+  "voluta_repository": "https://github.com/AndreasHad04/voluta-paris4",
+  "voluta_license": "CC BY-NC 4.0, https://creativecommons.org/licenses/by-nc/4.0/",
+  "decoding": "Pillow 12.3.0 with libjpeg-turbo 3.1.4.1. Each ink.lum contains the original grayscale JPEG samples in row-major order, one unsigned byte per pixel, without a header, inversion or resampling.",
+  "checksums": "sha256 covers the source bytes. git_blob is the Git object ID for VOLUTA files. lum_sha256 covers the corresponding decoded ink.lum.",
+  "files": [
+    {
+      "path": "t140/fine.bin.gz",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/voluta-paris4/0b4111110fb3c19772b8c3c414828d09b8293430/fine/t140.bin.gz",
+      "bytes": 261307,
+      "sha256": "d82012da6cdf8271ff93419b22da956b4716fcf0bc37577e39e34794beb0b211",
+      "git_blob": "69d0495976f96b3fa44aad7d43d94879f84276c4",
+      "width": 854,
+      "height": 839
+    },
+    {
+      "path": "t140/ink.jpg",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/voluta-paris4/49e071dcdba365c7b5f780758dd9ef3ed520b7f4/ink/PHercParis4_t140.jpg",
+      "bytes": 2020349,
+      "sha256": "36611710f6a6cb0a4f0bfdfeacb5747220e1b81e2f8a7b6fd4ef64461f089ae2",
+      "git_blob": "00f9ddd1bd1203ea21013cc08493f8d1d647a5f0",
+      "width": 3416,
+      "height": 3356,
+      "lum_sha256": "f4ac0cf5c50215b2c3b02dbacb047c3ef664d4e90a8d142f53c70d8d93d2aa8f"
+    },
+    {
+      "path": "t138/fine.bin.gz",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/voluta-paris4/0b4111110fb3c19772b8c3c414828d09b8293430/fine/t138.bin.gz",
+      "bytes": 280316,
+      "sha256": "a9d7bb3a56c5b6b47cea8ed9e632039861606babb80420d467bdf28a467ba06e",
+      "git_blob": "9a1c0a3606e9538ea6f8288ad8d54ccd96a9b98f",
+      "width": 854,
+      "height": 847
+    },
+    {
+      "path": "t138/ink.jpg",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/voluta-paris4/49e071dcdba365c7b5f780758dd9ef3ed520b7f4/ink/PHercParis4_t138.jpg",
+      "bytes": 2036918,
+      "sha256": "e20fb874392988704957ab289030208a4af94beab4fbaab5d304655de430fd17",
+      "git_blob": "8ee2cfab574d1b88366747242f0c5c7f6ea48df9",
+      "width": 3416,
+      "height": 3388,
+      "lum_sha256": "cd6bf29ec6ae3d12d4013bc1ba61b6960d9c1d31a1fac15971c24a8c4e637a25"
+    },
+    {
+      "path": "t141/fine.bin.gz",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/voluta-paris4/0b4111110fb3c19772b8c3c414828d09b8293430/fine/t141.bin.gz",
+      "bytes": 245797,
+      "sha256": "df42abbbf472adf378709051935e4a6d2b3753039f5e493dda583c2936efb2ca",
+      "git_blob": "43716fc8c9934043e4bda3151c7317f3433b7db7",
+      "width": 852,
+      "height": 786
+    },
+    {
+      "path": "t141/ink.jpg",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/voluta-paris4/49e071dcdba365c7b5f780758dd9ef3ed520b7f4/ink/PHercParis4_t141.jpg",
+      "bytes": 1784970,
+      "sha256": "b3b6eec80dc0564fe57f68968cbe9b479fd5b1fd22c153c751134cb01e309159",
+      "git_blob": "66b52ebe814a4a5f0f0e308148fd4e8b597208fd",
+      "width": 3408,
+      "height": 3144,
+      "lum_sha256": "340ceb7c95d72668b3be927a01b775637d503422815b36548be596985ca68c60"
+    },
+    {
+      "path": "t142/fine.bin.gz",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/voluta-paris4/0b4111110fb3c19772b8c3c414828d09b8293430/fine/t142.bin.gz",
+      "bytes": 238825,
+      "sha256": "a4265577a1df616f19f200b96d39872b64639a8e61f54547370d34aff0457a4a",
+      "git_blob": "6a15f318cb6fcc8ec21ade63c10eb4814004e651",
+      "width": 847,
+      "height": 775
+    },
+    {
+      "path": "t142/ink.jpg",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/voluta-paris4/49e071dcdba365c7b5f780758dd9ef3ed520b7f4/ink/PHercParis4_t142.jpg",
+      "bytes": 1652154,
+      "sha256": "8b6673352717e321a0f03e31322223290fdff19b5e8885139bdb05425ef4f59f",
+      "git_blob": "0c257941f497686fb5336cf1c335657fafea0400",
+      "width": 3388,
+      "height": 3100,
+      "lum_sha256": "36670e6d8102ddfc68d5d6bccea640039eeb19dd1a3bbc2025d5bb79f94c6a51"
+    },
+    {
+      "path": "june/x.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20260623171400-w126-127/mesh/20260623171400-on-20260411134726-2.4um.tifxyz/x.tif",
+      "bytes": 96497990,
+      "sha256": "2b7227afa6e3a0d05597ef2b8306fce593cb263dbd7843adb56f953d7a01495a",
+      "width": 7644,
+      "height": 3156
+    },
+    {
+      "path": "june/y.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20260623171400-w126-127/mesh/20260623171400-on-20260411134726-2.4um.tifxyz/y.tif",
+      "bytes": 96497990,
+      "sha256": "cb3370e65bb1ee4ab5e8d9d32eb05abac34b9cc84aa313293144945e39caa5e2",
+      "width": 7644,
+      "height": 3156
+    },
+    {
+      "path": "june/z.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20260623171400-w126-127/mesh/20260623171400-on-20260411134726-2.4um.tifxyz/z.tif",
+      "bytes": 96497990,
+      "sha256": "b518ab35fb554f16a4b07c2c968b77218995ac4806b4b597b742370011c3a1c1",
+      "width": 7644,
+      "height": 3156
+    },
+    {
+      "path": "june/ink.jpg",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20260623171400-w126-127/ink-detection/downsampled/PHercParis4-20260623171400-2.4um-0.22m-78keV-volume-20260411134726-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+      "bytes": 6286341,
+      "sha256": "9b12ee62269b416e922ba9071779f7530a3d172cd124cf0a4d3bb7bd5b494a01",
+      "width": 19110,
+      "height": 7890,
+      "lum_sha256": "15bd12c56806c02bcb2ed1ea74f519674211075af609b2343dae53de7ec6bbf6"
+    },
+    {
+      "path": "july/x.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20260701183150-w126-127/mesh/20260701183150-on-20260411134726-2.4um.tifxyz/x.tif",
+      "bytes": 145711238,
+      "sha256": "4add180a78ac78dab9efb743042093128626ddeff583c5816c2e763cb37fd038",
+      "width": 7744,
+      "height": 4704
+    },
+    {
+      "path": "july/y.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20260701183150-w126-127/mesh/20260701183150-on-20260411134726-2.4um.tifxyz/y.tif",
+      "bytes": 145711238,
+      "sha256": "93f46b559cced306d472af08387470eb96933be4a464521e286b780cfb755452",
+      "width": 7744,
+      "height": 4704
+    },
+    {
+      "path": "july/z.tif",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20260701183150-w126-127/mesh/20260701183150-on-20260411134726-2.4um.tifxyz/z.tif",
+      "bytes": 145711238,
+      "sha256": "62f694a2e0a1ea6bfd4d592f7066ce2b54f458e08df46ef13a615ac97a2d6024",
+      "width": 7744,
+      "height": 4704
+    },
+    {
+      "path": "july/ink.jpg",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20260701183150-w126-127/ink-detection/downsampled/PHercParis4-20260701183150-2.4um-0.22m-78keV-volume-20260411134726-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+      "bytes": 9150076,
+      "sha256": "0a7eb3c1912e7327c8a97e4c616a0204a73af6966bb4c6ffea0ac3a9ad588a93",
+      "width": 19360,
+      "height": 11760,
+      "lum_sha256": "17aca6eb9243b8c16eda45460aeea55d6859c1996898a6d51b3e123f882c2378"
+    }
+  ]
+}
