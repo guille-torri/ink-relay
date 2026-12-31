@@ -3,8 +3,10 @@
 // The first map wins ties in coverage. Keep both original projection records.
 const fs=require('node:fs'), path=require('node:path');
 const {tifxyz,voluta,project}=require('./relay.cjs');
-const {mapJob}=require('./map.cjs');
-const {render}=require('./report.cjs');
+const {mapJob,unpack}=require('./map.cjs');
+const {render,png}=require('./report.cjs');
+const {compare}=require('./concordance.cjs');
+const {screen}=require('./screen.cjs');
 
 function transfer(targetPath,step,a,b,work) {
   const pitch=Number(step);
@@ -23,8 +25,19 @@ function transfer(targetPath,step,a,b,work) {
   // Use the benchmark's two internal file labels for compatibility with render().
   const june=run(a,'june'), july=run(b,'july');
   const primary=june>=july?'june':'july';
-  const meta=render(work,'target',mesh.w-1,mesh.h-1,primary);
-  const details={...meta,pitch,inputs:{june:a,july:b},matched:{june,july}};
+  const other=primary==='june'?'july':'june';
+  const w=mesh.w-1,h=mesh.h-1;
+  const check=compare(w,h,unpack(work,'target',primary).rows,unpack(work,'target',other).rows);
+  const verdict=screen(check.full);
+  const meta=verdict==='passed'?render(work,'target',w,h,primary):{width:w,height:h,primary};
+  if(verdict==='passed'){
+    const b=fs.readFileSync(path.join(work,'target.u8')),mask=fs.readFileSync(path.join(work,'target.mask'));
+    for(const [name,flag] of [['before',1],['after',3]]){
+      const image=png(w,h,(x,y)=>{const i=x+y*w;return mask[i]&flag?255-b[i]:180;});
+      fs.writeFileSync(path.join(work,name+'.png'),image);
+    }
+  }
+  const details={...meta,pitch,inputs:{june:a,july:b},matched:{june,july},verdict,check};
   fs.writeFileSync(path.join(work,'target.json'),JSON.stringify(details,null,2)+'\n');
   return details;
 }

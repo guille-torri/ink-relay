@@ -151,6 +151,85 @@
       "width": 19360,
       "height": 11760,
       "lum_sha256": "17aca6eb9243b8c16eda45460aeea55d6859c1996898a6d51b3e123f882c2378"
+    },
+    {
+      "bytes": 70491014,
+      "sha256": "f7efbd981b3995489bdf7bac921ad8af6b17ef9160186dc7fe178c8a785c266b",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20260623170833-w124-125/mesh/20260623170833-on-20260411134726-2.4um.tifxyz/x.tif",
+      "path": "west/x.tif"
+    },
+    {
+      "bytes": 70491014,
+      "sha256": "4c06720307cb83669db29877cd3c612e40e481bd4e11433264ac93ee0ba7342a",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20260623170833-w124-125/mesh/20260623170833-on-20260411134726-2.4um.tifxyz/y.tif",
+      "path": "west/y.tif"
+    },
+    {
+      "bytes": 70491014,
+      "sha256": "652dca1f55b2426cbda5fe756412a0f8d4e199afa9ced55026f79c34771e0a3d",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20260623170833-w124-125/mesh/20260623170833-on-20260411134726-2.4um.tifxyz/z.tif",
+      "path": "west/z.tif"
+    },
+    {
+      "bytes": 6643703,
+      "sha256": "a6d965980afccfe39810315b9da3f4b2eaadd03130df7f6037d8aed1feaba74a",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercParis4/segments/20260623170833-w124-125/ink-detection/downsampled/PHercParis4-20260623170833-2.4um-0.22m-78keV-volume-20260411134726-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+      "lum_sha256": "566622753e3200861c7a49f76222768ef51bd1c6ac2d14de33eef2215f26ce85",
+      "path": "west/ink.jpg",
+      "width": 17400,
+      "height": 6330
+    },
+    {
+      "path": "t139/fine.bin.gz",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/voluta-paris4/0b4111110fb3c19772b8c3c414828d09b8293430/fine/t139.bin.gz",
+      "bytes": 273649,
+      "sha256": "97e01b21ef1475957b131290ed65e3b5313cabbf3bc47f8b5ca181e9ed7b03e0",
+      "git_blob": "f82b39128b401be7dc11efa8710f3479272d9771"
+    },
+    {
+      "path": "t139/ink.jpg",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/voluta-paris4/49e071dcdba365c7b5f780758dd9ef3ed520b7f4/ink/PHercParis4_t139.jpg",
+      "bytes": 2064948,
+      "sha256": "a2217eb5e57a55abbb5f3e6cef7821864ca8c0a933895429cf4e78db0fc69bfc",
+      "git_blob": "c84d1154efa7b0fce437d29f6220015826ea1340",
+      "width": 3424,
+      "height": 3372,
+      "lum_sha256": "a271e3916abd8a95082b30d3f7d5217a1bdd7bdad3bc7d49c96eca38f25d629b"
+    },
+    {
+      "path": "t143/fine.bin.gz",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/voluta-paris4/0b4111110fb3c19772b8c3c414828d09b8293430/fine/t143.bin.gz",
+      "bytes": 204096,
+      "sha256": "468f3a5365e9a6bea1c2cb15736de432c2c7013ebc177c17b227072e18eb3299",
+      "git_blob": "f3c46991413e997802df5aa3eb2d5ffc450caf18"
+    },
+    {
+      "path": "t143/ink.jpg",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/voluta-paris4/49e071dcdba365c7b5f780758dd9ef3ed520b7f4/ink/PHercParis4_t143.jpg",
+      "bytes": 1305831,
+      "sha256": "8748f2a1f35709b01b462e6b2a9e89fa7b1f2116a57a5548ca3aaada6b5faff0",
+      "git_blob": "1c88d1f832b1bf8680a24910980e11409a19dc7e",
+      "width": 3364,
+      "height": 2960,
+      "lum_sha256": "62cc31918e6417b08a80e215707eca156e83e403b83dd62d9507dbe53949b53d"
+    },
+    {
+      "path": "t144/fine.bin.gz",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/voluta-paris4/0b4111110fb3c19772b8c3c414828d09b8293430/fine/t144.bin.gz",
+      "bytes": 82438,
+      "sha256": "e959760d5ce58bd9356c1899d3a0e64c2619de1c713f23a3457fcf7c95eb4721",
+      "git_blob": "99050f810a5592a322cac24447626a6499b479e2"
+    },
+    {
+      "path": "t144/ink.jpg",
+      "url": "https://raw.githubusercontent.com/AndreasHad04/voluta-paris4/49e071dcdba365c7b5f780758dd9ef3ed520b7f4/ink/PHercParis4_t144.jpg",
+      "bytes": 386837,
+      "sha256": "2cbb2eafe80a494fb61119e41274078c63783979b0ac16c6c9914e86f815a245",
+      "git_blob": "8a37952538003233cdfd71e14e0c9dd7ac405e81",
+      "width": 3192,
+      "height": 2584,
+      "lum_sha256": "6028633af431bd913c5f72ef36a5967c67197558b09016e74eb518ef89f5bc55"
     }
-  ]
+  ],
+  "west": "20260623170833-w124-125, June 23, same scan and ds8 prediction recipe"
 }

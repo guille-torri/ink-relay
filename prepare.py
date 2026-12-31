@@ -8,7 +8,7 @@
 
 The data directory is its own cache. A second, read-only cache can supply
 missing originals using the same relative paths as sources.json. Allow
-1.2 GB for the 16 source files and six decoded grayscale arrays.
+2 GB for the 26 source files and ten decoded grayscale arrays.
 """
 
 import argparse

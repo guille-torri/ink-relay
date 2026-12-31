@@ -122,3 +122,19 @@ footer p{color:var(--muted);max-width:680px}
 }
 @media(max-width:370px){.legend{gap:10px}.legend label{font-size:12px}.gain strong{font-size:36px}.gain span{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.gain{min-width:269px;padding-left:31px}
+.gain strong{font-size:clamp(50px,4.6vw,65px)}
+.check52{border-top:1px solid var(--line);padding:42px 0 45px}
+.agreement{background:#efefe7;padding:24px 28px;border-radius:10px}
+.agreement h3{font-size:16px;line-height:1.3;letter-spacing:-.015em;margin:0 0 19px}
+.barline{display:grid;grid-template-columns:72px 1fr 43px;gap:12px;align-items:center;font:13px/2.15 Consolas,monospace;color:var(--muted)}
+.barline div{height:10px;border-radius:3px;background:#e1e3da}
+.barline i{display:block;height:100%;border-radius:3px;background:#97a49f}
+.barline b{text-align:right}
+.barline.aligned{color:var(--main);font-weight:bold}
+.barline.aligned i{background:var(--main)}
+.agreement p,.credit52{font-size:13px;color:var(--muted);margin-top:17px}
+.inside table{margin:14px 0 20px}
+@media(max-width:960px){.gain{min-width:227px;padding-left:22px}}
+@media(max-width:760px){.gain{padding:0;min-width:0}.gain strong{font-size:clamp(36px,9vw,45px)}.agreement{margin-top:22px;padding:18px}.barline{grid-template-columns:64px 1fr 40px;gap:8px}.check52{padding:28px 0}.gain span{line-height:1.23}.gain{column-gap:11px}}

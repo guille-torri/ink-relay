@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ink Relay — Two ink maps of PHerc. Paris. 4</title>
-<meta name="description" content="Compare two public ink predictions in the same 3D coordinates. Explore five examples and test the coverage gain across four turns of PHerc. Paris. 4.">
+<meta name="description" content="Compare two public ink predictions in the same 3D coordinates. Explore five examples and test the coverage gain across seven turns of PHerc. Paris. 4.">
 <meta name="theme-color" content="#f8f7f1">
 <link rel="icon" href="mark.svg">
 <link rel="stylesheet" href="style.css">
@@ -21,12 +21,12 @@
     <div>
       <div class="micro accent">Vesuvius Challenge &nbsp; / &nbsp; Progress Prizes</div>
       <h1>One scroll, <em>two ink maps.</em></h1>
-      <p>A gap in one flattened view of a scroll can have a prediction in another. Ink Relay uses the 3D scan to match the same patch of papyrus and bring both predictions into one view.</p>
+      <p>Two ways of flattening the same scroll can leave different gaps. Ink Relay matches the maps in 3D so readers can inspect predictions missing from one view, trace each score to its source and flag disagreements.</p>
     </div>
     <div class="gain">
-      <strong>+39.4%</strong>
+      <strong>+37.15%</strong>
       <span>more cells with an ink score</span>
-      <a href="#results">Across four turns &nbsp;↓</a>
+      <a href="#results">Across seven turns &nbsp;↓</a>
     </div>
   </section>
   <section class="viewer" aria-label="Interactive comparison">
@@ -68,43 +68,31 @@
     <div>
       <div class="micro accent">Coverage test</div>
       <h2>What did we gain?</h2>
-      <p>For each turn, we started with the map that covered more of it. The other map added <strong>64,359</strong> scores without changing any existing value, even a zero.</p>
-      <p>Coverage rose from <strong>22.3% to 31.0%</strong> of 733,567 eligible cells. The gain measures where a reviewer can inspect a prediction. Whether those marks are ink remains an open question.</p>
+      <p>For each turn, we started with the map that covered more of it. The other map added <strong>83,625</strong> scores without changing any existing value, even a zero.</p>
+      <p>Coverage rose from <strong>21.6% to 29.7%</strong> of 1,041,098 eligible cells. The gain measures where a reviewer can inspect a prediction. Whether those marks are ink remains an open question.</p>
     </div>
     <div class="chart">
       <table>
         <caption>Cells with a projected score, by turn</caption>
         <thead><tr><th>Turn</th><th>One map</th><th>Added</th><th>Combined</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">138</th><td>20,744</td><td>+63</td><td>20,807</td></tr>
-          <tr><th scope="row">140</th><td>68,382</td><td>+30,211</td><td>98,593</td></tr>
-          <tr><th scope="row">141</th><td>38,454</td><td>+23,181</td><td>61,635</td></tr>
-          <tr><th scope="row">142</th><td>35,656</td><td>+10,904</td><td>46,560</td></tr>
-        </tbody>
-        <tfoot><tr><th scope="row">Total</th><td>163,236</td><td>+64,359</td><td>227,595</td></tr></tfoot>
+        <tbody><tr><th scope="row">138</th><td>20,744</td><td>+63</td><td>20,807</td></tr>
+<tr><th scope="row">139</th><td>33,838</td><td>+13,349</td><td>47,187</td></tr>
+<tr><th scope="row">140</th><td>68,382</td><td>+30,211</td><td>98,593</td></tr>
+<tr><th scope="row">141</th><td>38,454</td><td>+23,181</td><td>61,635</td></tr>
+<tr><th scope="row">142</th><td>35,656</td><td>+10,904</td><td>46,560</td></tr>
+<tr><th scope="row">143</th><td>26,043</td><td>+5,017</td><td>31,060</td></tr>
+<tr><th scope="row">144</th><td>1,985</td><td>+900</td><td>2,885</td></tr></tbody><tfoot><tr><th scope="row">Total</th><td>225,102</td><td>+83,625</td><td>308,727</td></tr></tfoot>
       </table>
     </div>
   </section>
-  <section class="details" aria-label="Checks and limitations">
-    <details>
-      <summary>Do the added predictions line up?</summary>
-      <div class="inside">
-        <p>We checked added scores of at least 128/255 against a separate VOLUTA rendering of the same scan. At the matching location, <strong>52.1%</strong> also had a high score. Shifting the reference left or right by 8 or 16 cells dropped that to <strong>23.3–26.0%</strong>.</p>
-        <p>The comparison used the same 5,162 cells valid at all five offsets on turns 140–142. Turn 138 had none. This checks spatial alignment only. The renderings share scan data, and a nearby sheet can still pass the geometry checks.</p>
-      </div>
-    </details>
-    <details>
-      <summary>How does Ink Relay decide what to keep?</summary>
-      <div class="inside">
-        <p>Two public predictions for segment w126–127, from June 23 and July 1, use different surface meshes. For each eligible VOLUTA cell center, we look for a point within 30 µm on each mesh, with surface normals aligned to within 30° up to sign.</p>
-        <p>The primary map always wins an overlap. Of 39,224 overlaps, 3,184 fell on opposite sides of 128/255. Turn on <strong>Show conflicts</strong> to see them in rust. Each output keeps a source mask and the original match coordinates.</p>
-        <p>The five examples are enlarged, rotated crops. Totals use one sample per eligible cell on four turn grids selected for this case study. Other parts of the scroll may behave differently.</p>
-      </div>
-    </details>
-  </section>
+<section class="results check52"><div><div class="micro accent">Cross-map check</div><h2>Can one map predict the other?</h2><p>Where both maps covered the same spot, we hid the primary score and used the second map alone. It matched <strong>5,393 of 7,534</strong> high responses (71.6%) and flagged <strong>2,057 of 45,883</strong> low responses as high (4.5%).</p><p>Both maps share the same scan and model. This tests agreement between predictions. Only a separate reference could establish ink detection accuracy.</p></div><div class="agreement"><h3>What happens if we shift the second map?</h3><div class="barline"><span>-16 cells</span><div><i style="width:30.105%"></i></div><b>0.301</b></div>
+<div class="barline"><span>-8 cells</span><div><i style="width:28.001%"></i></div><b>0.280</b></div>
+<div class="barline aligned"><span>Aligned</span><div><i style="width:78.798%"></i></div><b>0.788</b></div>
+<div class="barline"><span>+8 cells</span><div><i style="width:27.204%"></i></div><b>0.272</b></div>
+<div class="barline"><span>+16 cells</span><div><i style="width:33.067%"></i></div><b>0.331</b></div><p>Dice similarity on the same 8,515 locations at every offset. A score of 1 means perfect overlap of high responses.</p></div></section><section class="details" aria-label="Evidence, methods and limits"><details><summary>Where did the method work best?</summary><div class="inside"><p>We began with turns 138, 140, 141 and 142. We then ran the same settings on turns 139, 143 and 144. The relative gain persisted, although agreement dropped. We report all seven together, including the weakest turn.</p><table><caption>Coverage and agreement by evaluation group</caption><thead><tr><th>Turn set</th><th>Gain</th><th>Overlap</th><th>Dice</th></tr></thead><tbody><tr><th scope="row">Initial four</th><td>39.4%</td><td>39,224</td><td>0.742</td></tr><tr><th scope="row">Next three</th><td>31.1%</td><td>14,193</td><td>0.614</td></tr><tr><th scope="row">All seven</th><td>37.1%</td><td>53,417</td><td>0.720</td></tr></tbody></table><p>The overlap test uses every location with two scores. The offset test also requires a donor score at each of four horizontal shifts. Both tests use a high-score cutoff of 128/255. These are retrospective checks on selected surfaces. Variation across turns limits generalization.</p><p>We also checked high additions on the original four turns against the VOLUTA rendering. Of 5,162 eligible sites, 52.1% were high at the aligned position versus 23.3–26.0% after shifts. <a href="results.json">Initial measurements</a> · <a href="concordance.json">Threshold checks</a></p></div></details><details><summary>When should a transfer stop?</summary><div class="inside"><p>A third map from w124–125 would add another 85,727 scores. Across 3,697 shared locations it agreed on just <strong>one of 78</strong> high responses in the paired map. Accepting it on geometric proximity alone would make the coverage figure misleading. We excluded it.</p><p>After this test, we added a screening rule to the renderer. It requires at least 256 shared cells, at least 16 high cells in each map on that overlap, and a Dice score of 0.40 or better. These settings are exploratory. On failure, the renderer saves the match records and diagnosis and withholds the combined image.</p></div></details><details><summary>Why keep the original scores? Three other scrolls</summary><div class="inside"><p>These earlier checks motivated the tool. They are separate from the Paris 4 coverage test.</p><p><strong><a href="https://scrollprize.org/data_browser/PHerc0211">PHerc. 211</a> · Continuity.</strong> Across a 256 × 136 sample, two of four detector maps contained a connected path from top to bottom at a 0.50 cutoff. The other two broke the path. A single maximum would hide that disagreement.</p><p><strong><a href="https://scrollprize.org/data_browser/PHerc0257">PHerc. 257</a> · Ambiguity.</strong> We tried a shape rule against 57 reference signs. Four examples of the intended class passed, along with five signs of other classes. We dropped the rule as a way to identify a letter.</p><p><strong><a href="https://scrollprize.org/data_browser/PHerc1447">PHerc. 1447</a> · Registration.</strong> We aligned an ink prediction to previously marked strokes on turn 62 using the texture of the sheet. Some strokes extended beyond the published marks. We kept the two layers separate for inspection.</p><p>These are technical observations only. We claim no new reading. <a href="https://github.com/guille-torri/ink-relay#related-checks">Locations and credits</a></p></div></details><details><summary>How to repeat the experiment</summary><div class="inside"><p>Use the June 23 and July 1 public w126–127 meshes for PHerc. Paris. 4, scan 20260411134726. Match each eligible VOLUTA cell center to each mesh within 30 µm and 30° of normal alignment, ignoring sign. A nearby sheet can still pass these checks.</p><p>Use the map with greater coverage on each turn as primary. Preserve every existing score, including zero. Of 53,417 shared cells, 4,198 disagreed at 128/255. The viewer marks conflicts in rust. Each output retains both source positions and a provenance mask.</p><p>We count one sample per eligible cell on each turn. The five rotated, more densely sampled crops illustrate the method and do not enter the totals. <a href="sources.json">Pinned inputs and checksums</a></p><p class="credit52">Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker, W. Brent Seales. <cite>Vesuvius Challenge - CT Scans of Herculaneum Papyri.</cite> Vesuvius Challenge.</p></div></details></section>
   <div class="repro">
     <a class="cta" href="https://github.com/guille-torri/ink-relay#reproduce-the-test">Reproduce the test <span aria-hidden="true">↗</span></a>
-    <a class="link" href="results.json">Full results (JSON) <span aria-hidden="true">↗</span></a>
+    <a class="link" href="extension.json">Full results (JSON) <span aria-hidden="true">↗</span></a>
   </div>
 </main>
 <footer class="wrap">
